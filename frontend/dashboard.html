@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mandi Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Mandi Price Checker</h2>
+
+
+<button onclick="logout()">Logout</button>
+
+<select id="crop">
+
+<option value="rice">Rice</option>
+<option value="wheat">Wheat</option>
+<option value="cotton">Cotton</option>
+<option value="maize">Maize</option>
+<option value="onion">Onion</option>
+<option value="tomato">Tomato</option>
+
+</select>
+
+<button onclick="getPrices()">Check Prices</button>
+
+<table id="priceTable">
+
+<tr>
+<th>Mandi</th>
+<th>Price</th>
+</tr>
+
+</table>
+
+</div>
+<canvas id="priceChart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
