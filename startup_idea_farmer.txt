@@ -1,0 +1,114 @@
+TECHNOLOGY SOLUTION FOR
+LACK OF PRICE VISIBILITY IN
+AGRICULTURAL MARKETS
+
+GROUP MEMBERS
+Jitendra Varma Chintagunta
+Tarun Karothi
+Ananda Naga Harsha Vardhan Reddy Vanukuri
+
+PROBLEM STATEMENT
+Farmers rely on middlemen while selling crops because they do not have clear
+visibility of actual market prices.
+Most farmers sell their produce without knowing:
+The price in nearby mandis
+Whether the quoted price is fair
+If better options exist on the same day
+
+WHO FACES THIS PROBLEM
+Small and marginal farmers who sell crops immediately after harvest
+Farmers who depend on local mandis and commission agents for price
+information
+Farmers with limited access to reliable, real-time market data
+
+Why this problem matters
+Farmers often sell crops below fair market value without realizing it
+Income varies heavily from season to season, making financial planning difficult
+Dependence on middlemen increases over time due to lack of alternatives
+Farmers lose confidence in their own decision-making and rely on external advice
+
+REAL-TIME PROBLEMS IN AGRICULTURAL SELLING
+
+.
+
+INFORMATION DEPENDENCY
+Farmers depend on traders or commission agents for price information instead of independent
+sources.
+VERBAL PRICE QUOTES
+Prices are shared verbally and vary from person to person, with no written or verified reference.
+LATE PRICE DISCOVERY
+Farmers learn the actual market price only after the crop is sold.
+MARKET VARIATION CONFUSION
+Price differences between nearby mandis are realised too late to make a better selling
+decision.
+TRUST-BASED SELLING
+Selling decisions are based on trust and urgency, not informed choice.
+
+USED FRAMEWORKS
+FOUNDER–MARKET FIT
+We have observed agricultural selling practices closely through nearby farming communities.
+Farmers frequently discuss prices with traders and rely on them for guidance.
+This repeated exposure gives us a clear understanding of how price information affects selling decisions
+
+I WANT THIS SOLUTION
+While interacting with farmers, a common frustration is visible.
+They want to know whether the price they are being offered is fair before selling.
+There is no simple and trusted way for them to check prices independently, which creates a strong personal need for better
+price awareness.
+
+TREND CHANGES
+Increased smartphone usage in rural areas
+Digitization of agricultural markets and records
+Growing focus on improving farmer income transparency
+
+PROXIES
+Stock market price boards for agricultural produce just as investors
+check live prices before buying or selling shares, farmers need access
+to current market prices before selling their crops, enabling informed
+decisions without adding trading complexity.
+
+IDEA SPACE
+Agriculture / Rural Supply Chain
+Focused on improving how farmers make selling decisions at the market
+level.
+
+.
+
+INCIDENT BASED
+PRICE DISCOVERY FAILURE AT TIME OF SALE
+A farmer harvested his crop and took it to the nearest mandi on the same day.
+The local trader quoted a price and assured him that it was the best available rate.
+Due to lack of verified price information, the farmer sold the produce immediately.
+Later that day, the farmer came to know through another farmer that a nearby mandi was offering a significantly
+higher price for the same crop.
+By then:
+The produce was already sold
+Transporting again was not possible
+The opportunity was permanently lost
+
+EVALUATION OF THE IDEA
+HOW BIG IS THIS IDEA?
+Agriculture involves a large section of the population
+Crop selling decisions happen every harvest cycle
+Even small price differences significantly affect farmer income
+The problem exists across crops, regions, and market sizes
+
+HOW SURE ARE WE THAT THIS IS A REAL PROBLEM?
+Farmers regularly complain about unfair or unclear pricing
+Price information is mostly controlled by middlemen
+Farmers often realise better prices only after selling
+Manual price enquiries are common but unreliable
+
+WHY IS THIS TEAM ELIGIBLE TO SOLVE THIS PROBLEM?
+We have direct exposure to farming environments
+We understand both ground-level challenges and basic technology
+We can access farmers for feedback and validation
+Our background allows us to convert observed problems into practical digital ideas
+
+THANK YOU
+harshavardhanreddy.v22@iiits.in
+tarun.k22@iiits.in
+
+jitendravarma.c22@iiits.in
+
+

@@ -1,0 +1,180 @@
+TECHNOLOGY SOLUTION FOR
+LACK OF PRICE VISIBILITY IN
+AGRICULTURAL MARKETS
+
+GROUP MEMBERS
+Jitendra Varma Chintagunta
+Tarun Karothi
+Ananda Naga Harsha Vardhan Reddy Vanukuri
+
+PROBLEM STATEMENT
+Farmers rely on middlemen while selling crops because they do not have clear
+visibility of actual market prices.
+Most farmers sell their produce without knowing:
+The price in nearby mandis
+Whether the quoted price is fair
+If better options exist on the same day
+
+Proposed Solution:
+
+.
+
+We propose a digital mandi price visibility platform that allows farmers to
+easily check and compare crop prices from nearby mandis. The system is
+designed to be simple, accessible, and usable on basic smartphones.
+
+Target Users:
+Primary Users: Small and marginal farmers.
+Secondary Users: Farmer groups and Farmer Producer Organizations (FPOs).
+
+MVP PLAN
+The MVP focuses on solving the core problem of price visibility.
+The first version includes the following features:
+Simple Login
+Crop Selection
+Mandi Selection
+Display of Today's Prices
+Comparison of prices across mandis
+
+WORKING MODEL OF MVP
+A simple website prototype was developed to demonstrate the functionality of the
+MVP. The user first logs in, then selects the crop they want to sell. After selecting
+the crop, the user can choose nearby mandis and view the prices offered in each
+mandi. This allows the farmer to compare prices and decide where to sell.
+
+Login
+
+select crop
+
+view prices
+
+Farmer Login
+
+Register
+
+Mandi Selection
+
+Display of Today's Prices
+
+Github:-https://github.com/Harshavardhanreddy02/Start-up
+
+Testing with Real Users
+The MVP was tested with 10 users including farmers and
+individuals familiar with agricultural markets. The testing was
+conducted through face‑to‑face interaction where users were
+shown the prototype and asked to perform basic actions such
+as selecting crops and viewing prices.
+
+User
+
+Occupation
+
+Interaction
+
+Feedback
+
+User 1
+
+Farmer
+
+Viewed crop prices
+
+Useful for checking prices
+
+User 2
+
+Farmer
+
+Compared mandis
+
+Helps decide where to sell
+
+User 3
+
+Friend
+
+Used crop selection
+
+Interface is simple
+
+User 4
+
+Friend
+
+Viewed prices
+
+Requested SMS alerts
+
+User 5
+
+Farmer
+
+Compared mandis
+
+Liked the idea
+
+User 6
+
+Farmer
+
+Viewed prices
+
+Needs local language
+support
+
+User 7
+
+Farmer
+
+Used prototype
+
+Would use before selling
+crops
+
+User 8
+
+Farmer
+
+Viewed prices
+
+Helpful for decision
+making
+
+User 9
+
+Friend
+
+Compared mandis
+
+Suggested price
+notifications
+
+User 10
+
+Farmer
+
+Viewed prices
+
+Very useful for farmers
+
+Key Insights from User Testing
+Most users responded positively to the idea. Farmers expressed that knowing mandi prices
+beforehand would help them make better selling decisions. Several users also suggested
+features such as SMS alerts for farmers without smartphones and local language support.
+
+Future Scope
+Future versions of the platform may include SMS alerts, integration with government mandi APIs,
+price prediction features, and a full Android application.
+
+Conclusion
+The MVP successfully demonstrates a simple solution to improve price transparency for
+farmers. User testing confirmed that farmers are interested in such a platform and believe it
+would help them make better market decisions.
+
+THANK YOU
+harshavardhanreddy.v22@iiits.in
+tarun.k22@iiits.in
+
+jitendravarma.c22@iiits.in
+
+

@@ -1,0 +1,14 @@
+{
+  "name": "mandi-price-checker-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Mandi Price Checker MVP",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000"
+  },
+  "keywords": ["agriculture", "mandi", "price", "farmers", "mvp"],
+  "author": "Harsha Vardhan Reddy",
+  "license": "ISC",
+  "dependencies": {}
+}
